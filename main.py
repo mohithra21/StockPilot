@@ -5,16 +5,64 @@ while(Y):
     total_investment=0
     total_current_market_value=0
     customername=input("Enter you name:")
+    customername=customername.strip().lower()
     if customername in cust_details:
         print("Customer already exist!")
+    elif not customername.replace(" ", "").isalpha() or len(customername)==0:
+        print("Invalid input,enter only alphabets")
     else:
+    
         cust_details[customername] = {}
-        total_noofstock=int(input("Total no of Stocks:"))
+        while(True):
+            try:
+                total_noofstock=int(input("Total no of Stocks:"))
+                if total_noofstock<=0:
+                    print("Enter only positive integers")
+                
+                else:
+                    break
+            except ValueError:
+                print("Enter only postive inetgers")
         for j in range(total_noofstock):
-            stock_name=input("Stock Name:")
-            stock_quantity=int(input("Stock Quantity:"))
-            stock_purchaseprice=float(input("Stock purchase price:"))
-            stock_currentpricevalue=float(input("Stocks current market value:"))
+            while(True):
+                stock_name=input("Stock Name:")
+                stock_name=stock_name.strip().lower()
+                if stock_name in cust_details[customername].keys():
+                    print("The stock is already present")
+                elif len(stock_name)==0:
+                    print("Enter valid stock name")
+                else:
+                    break
+
+            while(True):
+                try:
+                    stock_quantity=int(input("Stock Quantity:"))
+                    if stock_quantity<=0:
+                        print("Enter only positive integers")
+                                    
+                    else:
+                        break
+                except ValueError:
+                    print("Please enter a valid integer.")
+            while(True):
+                try:
+                    stock_purchaseprice=float(input("Stock purchase price:"))
+                    if stock_purchaseprice<0:
+                        print("Enter only valid numbers")
+                    else:
+                        break
+                except ValueError:
+                    print("Enter only valid numbers")
+            while(True):
+                try:
+                    stock_currentpricevalue=float(input("Stocks current market value:"))
+                    if stock_currentpricevalue<0:
+                        print("Enter only valid numbers")
+                    else:
+                        break
+                except ValueError:
+                    print("Enter only valid numbers")
+
             cust_details[customername][stock_name]={"Stock Quantity": stock_quantity,"Stock Purphase Price": stock_purchaseprice,"Stock Current Market value":stock_currentpricevalue}
         for stockname,stockdetails in cust_details[customername].items():
             stock_investment=stockdetails["Stock Quantity"]*stockdetails["Stock Purphase Price"]
@@ -53,11 +101,17 @@ while(Y):
         
         else:
             print("percentage cannot be calculated because the investment is zero.")
-        repeat=input("Is another customer to be added(YES/NO):")
-        if repeat.lower()=="yes":
-            Y=True
-        else:
-            Y=False
+        while(True):
+            repeat=input("Is another customer to be added(YES/NO):")
+            repeat=repeat.lower().strip()
+            if repeat=="yes":
+                Y=True
+                break
+            elif repeat=="no":
+                Y=False
+                break
+            else:
+                print("Enter Yes/No")
     
 
 

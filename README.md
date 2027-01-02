@@ -131,7 +131,7 @@ python main.py
 
 ## 👩‍💻 Developer
 
-**Mohithra21**
+**Mohithra A**
 
 GitHub: [StockPilot Repository](https://github.com/mohithra21/StockPilot)
 

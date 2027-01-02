@@ -1,25 +1,12 @@
-
 # StockPilot 📈
 
 ### Python-Based Multi-Customer Stock Portfolio Tracker
 
-StockPilot is a Python-based stock portfolio tracking application designed to manage multiple customers and their stock holdings. It calculates individual stock profit/loss, customer portfolio performance, and overall investment returns.
-
----
-
-## 🚀 Project Progress
-
-- [x] Phase 1 – Basic Portfolio Tracking
-- [x] Phase 2 – Input Validation and Error Handling
-- [ ] Phase 3 – Data Persistence Using JSON
-- [ ] Phase 4 – Portfolio Search and Update Operations
-- [ ] Phase 5 – Advanced Portfolio Analytics
+StockPilot is a Python-based stock portfolio tracking application designed to manage multiple customers and their stock holdings. It calculates individual stock profit/loss and overall portfolio returns.
 
 ---
 
 ## Phase 1: Basic Portfolio Tracking
-
-Implemented the fundamental stock portfolio tracking functionalities.
 
 ### Features
 - Multi-customer portfolio management.
@@ -37,23 +24,21 @@ Implemented the fundamental stock portfolio tracking functionalities.
 
 ## Phase 2: Input Validation and Error Handling
 
-Improved application reliability by introducing input validation and exception handling.
-
 ### Features
 - Customer name validation.
-- Removes unnecessary leading and trailing spaces.
-- Prevents duplicate customer entries.
-- Prevents duplicate stock entries within a customer's portfolio.
-- Validates positive stock quantities.
-- Validates non-negative purchase prices.
-- Validates non-negative current market prices.
-- Handles invalid numeric inputs using try-except.
-- Handles invalid customer continuation responses.
-- Repeatedly requests input until valid values are provided.
+- Remove unnecessary leading and trailing spaces.
+- Prevent duplicate customer entries.
+- Prevent duplicate stock entries within a customer's portfolio.
+- Validate positive stock quantities.
+- Validate non-negative purchase prices.
+- Validate non-negative current market prices.
+- Handle invalid numeric inputs using try-except.
+- Handle invalid customer continuation responses.
+- Repeatedly request input until valid values are provided.
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -67,7 +52,7 @@ Improved application reliability by introducing input validation and exception h
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 StockPilot/
@@ -79,13 +64,7 @@ StockPilot/
 
 ---
 
-## ▶️ How to Run
-
-### Prerequisites
-- Python 3 installed.
-- VS Code or another Python-supported editor.
-
-### Steps
+## How to Run
 
 **1. Clone the repository**
 
@@ -104,37 +83,3 @@ cd StockPilot
 ```bash
 python main.py
 ```
-
----
-
-## 📊 Current Limitations
-
-- Customer and stock information is currently stored in memory.
-- Data is not retained after the application terminates.
-- Stock prices are entered manually.
-- No live stock market API integration yet.
-- Currently operates through a command-line interface.
-
----
-
-## 🔮 Future Enhancements
-
-- JSON-based data persistence.
-- Search, update, and delete customer portfolios.
-- Live stock market price integration.
-- Historical portfolio performance tracking.
-- Advanced financial analytics.
-- Graphical dashboard.
-- Database integration.
-
----
-
-## 👩‍💻 Developer
-
-**Mohithra21**
-
-GitHub: [StockPilot Repository](https://github.com/mohithra21/StockPilot)
-
----
-
-*StockPilot is an evolving project built incrementally to strengthen Python programming, data structures, validation, exception handling, and software development practices.*

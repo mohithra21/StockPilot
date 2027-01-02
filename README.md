@@ -83,3 +83,16 @@ cd StockPilot
 ```bash
 python main.py
 ```
+
+---
+
+## 📊 Current Limitations
+
+- Customer and stock information is currently stored in memory.
+- Data is not retained after the application terminates.
+- Stock prices are entered manually.
+- No live stock market API integration yet.
+- Currently operates through a command-line interface.
+
+
+
